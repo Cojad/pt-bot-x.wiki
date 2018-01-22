@@ -6,3 +6,5 @@ install:
 # run script
 curl -sLO https://raw.githubusercontent.com/Cojad/pt-bot-x/master/ptx/ptx.sh|bash ptx.sh -
 ```
+
+Edit config.php to match your vps settings
